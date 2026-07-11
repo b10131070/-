@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>同學會｜指揮中心</title>
+    <style>
+        :root {
+            --concrete: #b0b0b0;
+            --dark-concrete: #808080;
+            --text-color: #333;
+            --bg-color: #f0f0f0;
+        }
+        body { 
+            font-family: 'Helvetica Neue', Arial, sans-serif; 
+            padding: 20px; 
+            background: var(--bg-color); 
+            color: var(--text-color);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        .container { width: 100%; max-width: 400px; }
+        .card { 
+            background: #e0e0e0; 
+            padding: 20px; 
+            border-radius: 2px; 
+            margin-bottom: 20px; 
+            box-shadow: 5px 5px 10px #bebebe, -5px -5px 10px #ffffff;
+            border-left: 8px solid var(--concrete);
+        }
+        h2 { font-size: 1.2rem; margin-top: 0; color: #444; letter-spacing: 1px; }
+        .btn { 
+            display: block; width: 100%; padding: 15px; margin: 15px 0; 
+            background: #333; color: #fff; text-align: center; 
+            text-decoration: none; font-weight: bold; border-radius: 2px;
+            transition: background 0.3s;
+        }
+        .btn:hover { background: #555; }
+        .info { font-size: 0.9rem; color: #666; }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <div class="card">
+        <h2>📍 集合地點：劍潭站</h2>
+        <p class="info">⏰ 09:45 集合 | 10:05 強制出發</p>
+        <a href="https://maps.app.goo.gl/劍潭停車場連結" class="btn">開啟地圖導航</a>
+    </div>
+
+    <div class="card">
+        <h2>🚗 A車隊 (俊穎)</h2>
+        <p class="info">乘客：阿龍、林翼、吳班森、宏凱</p>
+        <a href="https://maps.app.goo.gl/您的位置連結" class="btn">即時位置共享</a>
+    </div>
+
+    <div class="card">
+        <h2>🚗 B車隊 (小燁)</h2>
+        <p class="info">乘客：炎燻、學姊、致齊</p>
+        <a href="https://maps.app.goo.gl/小燁位置連結" class="btn">即時位置共享</a>
+    </div>
+
+    <div class="card">
+        <h2>🍴 行程摘要</h2>
+        <p class="info">
+            11:00 松竹園午餐<br>
+            12:30 轉場市區<br>
+            14:00 三徑就荒茶敘
+        </p>
+    </div>
+</div>
+
+</body>
+</html>
